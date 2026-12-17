@@ -3,12 +3,11 @@
 ![Mario-Desktop-chill](https://user-images.githubusercontent.com/91795267/202699666-ae0a7764-b7ef-4375-bd7e-0fad7b35fb65.gif)
 
 ## 💫 About Me:
-🌏 Hi, I'm [@Sas2k](https://github.com/Sas2k). A programmer who is fluent in python.<br>🌵 I live in Sri Lanka.<br>🎻 I'm a violinist<br>🏫 I currently learn at Thurstan College.<br> and a top 10 finalist in Python Discord's 2022 Code Jam
+🌏 Hi, I'm [@Sas2k](https://github.com/Sas2k). A programmer who is fluent in python.<br>🌵 I live in Sri Lanka.<br>🎻 I'm a violinist<br> and a top 10 finalist in Python Discord's 2022 Code Jam
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/897042859851665438) 
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sasenp) 
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/17240786)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/Sas8dp)
 [![Dev.to blog](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/sas2k)
 [![MuseScore](https://img.shields.io/badge/musescore-%231A70B8.svg?&style=for-the-badge&logo=musescore&logoColor=white)](https://musescore.com/user/52535498)
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/Sas2k/)
